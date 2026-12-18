@@ -59,15 +59,15 @@
   "magiasTradicionais": [
     {
       "name": "Amarração amorosa",
-      "price": "R$ 90,00"
+      "price": "R$ 60,00"
     },
     {
       "name": "Obsessão amorosa",
-      "price": "R$ 105,00"
+      "price": "R$ 70,00"
     },
     {
       "name": "Adoçamento",
-      "price": "R$ 50,00"
+      "price": "R$ 40,00"
     },
     {
       "name": "Glamour",
@@ -75,27 +75,27 @@
     },
     {
       "name": "Atrair dinheiro",
-      "price": "R$ 70,00"
-    },
-    {
-      "name": "Reconciliação",
       "price": "R$ 60,00"
     },
     {
+      "name": "Reconciliação",
+      "price": "R$ 49,90"
+    },
+    {
       "name": "Afastamento",
-      "price": "R$ 70,00"
+      "price": "R$ 50,00"
     },
     {
       "name": "Brochamento",
-      "price": "R$ 55,00"
+      "price": "R$ 70,00"
     },
     {
       "name": "Cobrar karma",
-      "price": "R$ 55,00"
+      "price": "R$ 70,00"
     },
     {
       "name": "Corte de laços",
-      "price": "R$ 70,00"
+      "price": "R$ 49,90"
     },
     {
       "name": "Quebra de demanda",
@@ -103,15 +103,15 @@
     },
     {
       "name": "Atrair cliente",
-      "price": "R$ 70,00"
+      "price": "R$ 69,90"
     },
     {
       "name": "Vira pensamento",
-      "price": "R$ 100,00"
+      "price": "R$ 70,00"
     },
     {
       "name": "Personalizado",
-      "price": "R$ 60,00 a R$ 350,00"
+      "price": "R$ 49,90 a R$ 350,00"
     }
   ],
   "magiasComLucifer": [
@@ -414,11 +414,11 @@
   "fotoPerfil": "/img/arthur.jpg",
   "estatisticas": [
     {
-      "value": "+53",
+      "value": "+58",
       "label": "Trabalhos realizados"
     },
     {
-      "value": "+291",
+      "value": "+328",
       "label": "Tiragens feitas"
     }
   ]
