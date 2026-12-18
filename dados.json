@@ -328,36 +328,36 @@
   ],
   "garantias": [
     {
-      "id": "execucao",
-      "title": "Garantia de execução",
-      "summary": "Se a magia não surtir o efeito esperado em até 7 meses, o ritual será refeito gratuitamente.",
+      "id": "Direito A Desconto de 10%",
+      "title": "Desconto Exclusivo em Qualquer VIP",
+      "summary": "Desconto de 10% em qualquer VIP!",
       "conditions": [
         {
-          "label": "Prazo",
-          "value": "Até 7 meses"
+          "label": "Quais Vips",
+          "value": "Todos"
         },
         {
           "label": "O que cobre",
-          "value": "Refazimento gratuito do ritual"
+          "value": "Desconto Garantido"
         },
         {
           "label": "Quando se aplica",
-          "value": "Quando a magia não surtir o efeito esperado dentro do prazo"
+          "value": "Quando Qualquer Magia For Adquirida"
         }
       ]
     },
     {
       "id": "acompanhamento",
       "title": "Acompanhamento",
-      "summary": "Durante os 7 meses ou até que o ritual apresente o efeito esperado, o cliente terá direito a 2 tiragens mensais para acompanhar o status do ritual.",
+      "summary": "até que o ritual apresente o efeito esperado, o cliente terá direito a 2 tiragens para acompanhar o trabalho",
       "conditions": [
         {
           "label": "Duração",
-          "value": "Durante os 7 meses ou até o ritual apresentar o efeito esperado"
+          "value": "até o ritual apresentar o efeito esperado"
         },
         {
           "label": "O que inclui",
-          "value": "2 tiragens por mês"
+          "value": "2 tiragens unicas"
         },
         {
           "label": "Finalidade",
